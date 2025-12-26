@@ -1,0 +1,62 @@
+# =====================================================
+# CORE FRAMEWORKS - Web UI + Backend APIs (ALL PROJECTS)
+# =====================================================
+streamlit==1.38.0          # Interactive dashboards + multi-page apps (Student/Faculty/HOD views)
+fastapi==0.115.0           # REST APIs for PHP↔Python bridge + agent endpoints
+uvicorn[standard]==0.30.6  # ASGI server to run FastAPI (uvicorn api.main:app --reload)
+python-multipart==0.0.9    # File uploads (Excel/PDF submissions in Viveka/Yojana)
+
+# =====================================================
+# DATABASE - MySQL + Data Processing
+# =====================================================
+mysql-connector-python==9.1.0  # Connect Python to XAMPP MySQL (student/course/results tables)
+pandas==2.2.2          # Excel/CSV processing (Sangrah imports, Anvesha analysis)
+python-dotenv==1.0.1   # Load .env secrets (DB passwords, Ollama model names)
+
+# =====================================================
+# AGENTIC AI - Local LLMs + Reasoning
+# =====================================================
+ollama==0.3.3          # Local LLM inference (Llama3.2) - Reasoning/Planning core
+langchain-community==0.2.16  # Agent frameworks + prompt chaining (Planner/Resolver agents)
+langchain-ollama==0.2.2     # LangChain integration with Ollama (local-first)
+pydantic==2.9.2       # Data validation (API request/response schemas)
+
+# =====================================================
+# OCR + MULTIMODAL - Anvesha/Viveka/Sangrah
+# =====================================================
+pytesseract==0.3.13    # Tesseract OCR wrapper (printed PDFs → text)
+pillow==10.4.0         # Image processing (resize/crop scanned submissions)
+pdfplumber==0.11.4     # PDF text extraction (results/question papers)
+python-docx==1.1.2     # DOCX processing (Sangrah multi-format ingestion)
+
+# =====================================================
+# REPORTS + EXPORTS - PDF/ICS Generation
+# =====================================================
+reportlab==4.2.2       # PDF generation (Yojana papers, Anvesha reports, Samaya TT)
+icalendar==5.0.10     # ICS calendar export (Samaya personalTT)
+openpyxl==3.1.5        # Excel export (.xlsx) - Faculty reports
+
+# =====================================================
+# UTILITIES - Logging + Testing + Security
+# =====================================================
+python-jose[cryptography]==3.3.0  # JWT tokens (RBAC - Student/Faculty/HOD login)
+cryptography==43.0.1    # AES-256 encryption (student data, secure PDFs)
+pytest==8.3.3          # Unit tests (agent workflows, API endpoints)
+httpx==0.27.0          # HTTP client (test FastAPI endpoints)
+
+# =====================================================
+# PLAGIARISM - Viveka Only (Optional for others)
+# =====================================================
+scikit-learn==1.5.1    # TF-IDF + cosine similarity (text plagiarism)
+tree-sitter==0.22.2    # Code AST parsing (Python/C++/Java plagiarism detection)
+
+# =====================================================
+# DEVELOPMENT - Local Debugging
+# =====================================================
+rich==13.9.2           # Colored terminal output (debug agent reasoning)
+python-dateutil==2.9.0 # Date parsing (result dates, exam schedules)
+
+# =====================================================
+# Pin versions for workshop consistency (<8GB RAM)
+# =====================================================
+# Total install size: ~450MB | Tested on Windows 11 + Python 3.12
